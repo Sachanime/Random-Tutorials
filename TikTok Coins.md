@@ -1,4 +1,7 @@
 # Recharger sur TikTok Coins
+
+[![Support my work](https://img.buymeacoffee.com/button-api/?text=Support%20my%20work&emoji=&slug=Sachanime&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00)](https://www.buymeacoffee.com/Sachanime)
+
 Ce tuto va vous montrer comment recharger vos pièces TikTok afin de faire des économies
 
 ## Obtenir des Dollars USD
