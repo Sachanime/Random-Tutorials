@@ -29,9 +29,9 @@ Une fois que vous avez vérifier le taux de change, appuyez sur "Vendre EUR pour
 ## Utiliser un VPN
 
 Maintenant que vous êtes en possessions de Dollars USD, la prochaine étape consiste à télécharger un VPN<br>
-Personellement j'utilise [Private Internet Access](https://www.privateinternetaccess.com/fr/) qui est payant mais il en existe des gratuits comme [Planet VPN](https://freevpnplanet.com/fr/) qui fait tout à fait le l'affaire pour cet usage
+Personellement j'utilise [Private Internet Access](https://www.privateinternetaccess.com/fr/) qui est payant mais il en existe des gratuits comme [VPN.lat](https://vpn.lat/) qui fait tout à fait le l'affaire pour cet usage
 
-Une fois que vous avez télécharger votre VPN, connectez vous sur un serveur situé aux Etats-Unis
+Une fois que vous avez télécharger votre VPN, connectez vous sur un serveur situé aux Panama
 
 ![PIA](assets/PIA.png)
 
