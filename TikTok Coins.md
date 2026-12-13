@@ -6,12 +6,12 @@ Ce tuto va vous montrer comment recharger vos pièces TikTok afin de faire des �
 
 ## Obtenir des Dollars USD
 
-La prmière étape consiste à convertir vos Euros en Dollars USD via une banque en ligne
+La prmière étape consiste à convertir vos Euros en Dollars USD via PayPal ou une banque en ligne
 
 > \[!NOTE]\
 > PayPal transferera automatiquement vous Euros en Dollars USD au moment de l'achat mais les taux de changent sont beacoup moins avantageux
 
-Nous utiliserons Revolut dans ce tutoriel
+Nous utiliserons la banque en ligne Revolut dans ce tutoriel
 
 > \[!WARNING]\
 > Les taux de changes peuvent varier au cours du temps<br>
